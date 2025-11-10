@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ärraved x Mirosaft – Vorbestellung</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      background: white;
+      max-width: 420px;
+      margin: auto;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    h1 {
+      margin-bottom: 5px;
+    }
+    p {
+      color: #444;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+    button {
+      background-color: #000;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button:hover {
+      background-color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Ärraved x Mirosaft</h1>
+    <p>Limited Edition T-Shirt – jetzt vorbestellen</p>
+    <img src="https://via.placeholder.com/400x400.png?text=T-Shirt+Placeholder" alt="T-Shirt Platzhalterbild">
+
+    <form action="https://formspree.io/f/mrbrzjyp" method="POST">
+      <input type="text" name="vorname" placeholder="Vorname" required>
+      <input type="text" name="nachname" placeholder="Nachname" required>
+      <input type="tel" name="telefonnummer" placeholder="Telefonnummer" required>
+      <select name="größe" required>
+        <option value="">Größe wählen</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+      </select>
+      <button type="submit">Vorbestellen</button>
+    </form>
+  </div>
+</body>
+</html>
